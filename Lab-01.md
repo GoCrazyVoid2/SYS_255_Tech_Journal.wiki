@@ -6,7 +6,9 @@
 * set network 1 to Named LAN
 * Make sure to name the networks
 
-```bash
+```
+How to set up WAN
+
 Select 2 to Set interface IP Address
 Select 1 to pick the WAN interface
 Do not use DHCP for the WAN IPv4 address
