@@ -4,4 +4,4 @@
 * Tracert
 * set network 0 to WAN
 * set network 1 to Named LAN
-* Make sure to name the network
+* Make sure to name the network 
