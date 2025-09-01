@@ -1,4 +1,4 @@
-*# Lab 01
+# Lab 01
 
 ## Important Commands/Important Steps
 -Tracert
