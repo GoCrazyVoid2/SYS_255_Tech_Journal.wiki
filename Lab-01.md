@@ -5,6 +5,9 @@
 * set network 0 to WAN
 * set network 1 to Named LAN
 * Make sure to name the networks
+* whoami
+* hostname
+
 
 ```
 How to set up WAN
@@ -25,5 +28,19 @@ When asked about HTTP for the GUI, respond no (we want to use secure https)
 
 ## Important Reminders
 
-Make sure to restart firewall if during setup you cannot access webpages.
-When setting up the pfsense network make sure to allow private networks so it will run properly
+* Make sure to restart firewall if during setup you cannot access webpages.
+* When setting up the pfsense network make sure to allow private networks so it will run properly
+* to get to ipv4 set up go into network and right click on properties on network until you can edit it.
+
+'''
+Your hostname/computer name should be set to wks01-yourfirstname.
+
+Open File Explorer
+Right-click on “This PC”
+Click “Properties”
+Click on “Change Settings”
+Click “Change” next to “To rename this computer…”
+Then type: wks01-yourfirstname
+Check “firstname” to your real first name.
+
+'''
