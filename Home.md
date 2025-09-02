@@ -9,3 +9,4 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Lab 01]]
 ## Week 2: DNS and the ADDS Role
 - [[Lab 02]]
+- [[Notes for 2nd Week]]
