@@ -10,3 +10,4 @@ Active Directory is a Database full of objects (have classes and attributes that
 * PTR - Pointer Record used to resolve IPv4 address to a name
 * MX - Mail Exchange used to identify the email servers for a domain
 * SRV - Service locator used to locate services such as SIP Servers, Conference Servers ect
+
