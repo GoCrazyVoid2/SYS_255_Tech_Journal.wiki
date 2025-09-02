@@ -1,1 +1,1 @@
-Hola
+<img width="952" height="738" alt="{32881EE6-0003-464B-9FEE-6EB1C9C3EE81}" src="https://github.com/user-attachments/assets/5a24a632-ded7-4457-b937-c1eca0cd31ce" />
