@@ -7,3 +7,5 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 
 ## Week 1: Course Overview and Lab Prep
 - [[Lab 01]]
+## Week 2: DNS and the ADDS Role
+- [[Lab 02]]
