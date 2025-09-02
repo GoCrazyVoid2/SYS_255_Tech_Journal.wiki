@@ -22,3 +22,8 @@ Do not enable DHCP server on WAN
 When asked about HTTP for the GUI, respond no (we want to use secure https)
 
 ```
+
+## Important Reminders
+
+Make sure to restart firewall if during setup you cannot access webpages.
+When setting up the pfsense network make sure to allow private networks so it will run properly
