@@ -1,5 +1,5 @@
 # Lab 02
-//Formatted using ChatGPT to be more cohesive and enhances how I typed my problems and common mistakes
+_Formatted using ChatGPT to be more cohesive and enhances how I typed my problems and common mistakes_
 ## Initial Setup (Important)
 <img width="952" height="738" alt="{32881EE6-0003-464B-9FEE-6EB1C9C3EE81}" src="https://github.com/user-attachments/assets/5a24a632-ded7-4457-b937-c1eca0cd31ce" />
 
