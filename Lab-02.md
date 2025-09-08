@@ -29,6 +29,6 @@ DNS 10.0.5.2
 ^Make sure this is setup correctly or there will be problems
 
 ## Mistakes
-*Forgot to update preferred DNS server
-*Forgot to login to account on the domain and was still on the -loc account setup in previous lab. 
-*Didn't make a separate user on the ad that isnt the admin which was needed to properly use it.
+* Forgot to update preferred DNS server
+* Forgot to login to account on the domain and was still on the -loc account setup in previous lab. 
+* Didn't make a separate user on the ad that isnt the admin which was needed to properly use it.
