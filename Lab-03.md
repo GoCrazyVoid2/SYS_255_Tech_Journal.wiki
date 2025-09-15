@@ -18,7 +18,6 @@
 * groups shows the groups the current user you are on is assigned to
 
 ## How to set up a static ip 
-# Setting a Static IP on CentOS
 
 1. List Network Interfaces
 Log in as root and run the following command to see all network interfaces:
