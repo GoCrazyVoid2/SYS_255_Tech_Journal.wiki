@@ -5,6 +5,11 @@
 * usermod -aG wheel logan (adds account to the wheel group)
 * ssh (this lets you login remotely)
 
+# Important Info
+* When searching with cat you can use | grep and whatever word you want to look for to make it filtered to what you want.
+* whoami can also be used in linux
+
+
 # Some fun commands that are somewhat helpful
 * Nano for text editing (I much prefer this over vim to be honest)
 * yes "_" repeats text for however long until you press ctrl z
