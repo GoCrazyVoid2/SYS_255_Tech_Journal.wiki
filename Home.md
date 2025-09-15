@@ -13,3 +13,4 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 ## Week 3: Linux
 
 - [[Notes for 3rd Week]]
+- [[Lab 03]]
