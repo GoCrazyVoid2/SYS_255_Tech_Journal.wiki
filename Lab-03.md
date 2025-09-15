@@ -13,26 +13,45 @@
 * groups shows the groups the current user you are on is assigned to
 
 ## How to set up a static ip 
-To do this, log in as root and type the following command to get a list of all of your system's network interfaces:
+# Setting a Static IP on CentOS
+
+1. List Network Interfaces
+Log in as root and run the following command to see all network interfaces:
 ip addr list
-If you have only one network card installed, it should be very easy to find out its name; just select the one not named lo (which is the loopback device). If you got more than one, having a look at the IP addresses of the different devices can help you choose the right one. In our example, the device is called enp0s3.
-Next, make a backup of the network interface configuration file (change the enp0s3 part accordingly, if your network interface is named differently):
-cp /etc/sysconfig/network-scripts/ifcfg-enp0s3/etc/sysconfig/network-scripts/ifcfg-enp0s3.BAK
-When you are ready to proceed, open the following file in your favorite text editor by typing what is shown next:
+- If you have only one network card installed, select the interface not named 'lo' (the loopback device).
+- If multiple interfaces exist, check the IP addresses to choose the correct one.
+- Example device: enp0s3
+
+2. Backup the Network Interface Configuration File
+Create a backup of the configuration file (replace enp0s3 if your interface has a different name):
+cp /etc/sysconfig/network-scripts/ifcfg-enp0s3 /etc/sysconfig/network-scripts/ifcfg-enp0s3.BAK
+
+3. Edit the Configuration File
+Open the file in your text editor:
 vi /etc/sysconfig/network-scripts/ifcfg-enp0s3
-Now, work down the file and apply the following changes:
+
+4. Apply the Following Changes
+Modify or add these lines:
 NM_CONTROLLED="no"
 BOOTPROTO=none
 DEFROUTE=yes
 PEERDNS=no
 PEERROUTES=yes
 IPV4_FAILURE_FATAL=yes
-Now, add your IP information by customizing the values of XXX.XXX.XXX.XXX as required:
+
+5. Add IP Address Information
+Replace XXX.XXX.XXX.XXX with your network values:
 IPADDR=XXX.XXX.XXX.XXX
-NETMASK= XXX.XXX.XXX.XXX
-BROADCAST= XXX.XXX.XXX.XXX
-We must now add a default gateway. Typically, this should be the address of your router. To do this, simply add a new line at the bottom of the file, as shown next, and customize the value as required:
+NETMASK=XXX.XXX.XXX.XXX
+BROADCAST=XXX.XXX.XXX.XXX
+
+6. Add a Default Gateway
+Add at the bottom of the file (replace XXX.XXX.XXX.XXX with your router IP):
 GATEWAY=XXX.XXX.XXX.XXX
-When ready, save and close the file before repeating this step for any remaining Ethernet devices that you want to make static. When doing this, remember to assign a different IP address to each device.
-When finished, save and close this file before restarting your network service:
+
+7. Repeat for Other Interfaces (Optional)
+- Repeat for additional Ethernet devices, assigning a unique IP to each.
+
+8. Restart the Network Service
+Save the file and restart the network:
 systemctl restart network
