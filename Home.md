@@ -14,3 +14,4 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Lab 03]]
 ## Week 4: DHCP
 - [[Lab 04]]
+- [[Linux Permissions]]
