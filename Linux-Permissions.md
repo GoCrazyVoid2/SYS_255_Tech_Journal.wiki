@@ -38,4 +38,21 @@ Permissions are represented as:
 r = read
 w = write
 x = execute
+'''
 
+to check if things are set correctly do this
+'''
+# Check user group memberships
+id alice
+id bob
+id charlie
+id fred
+
+# Check directory permissions
+ls -ld /home/marketing /home/management
+
+# Check file permissions
+ls -l /home/marketing/newproducts.txt
+ls -l /home/management/bobreview.txt
+
+'''
