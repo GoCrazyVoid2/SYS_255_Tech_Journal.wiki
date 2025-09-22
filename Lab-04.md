@@ -27,17 +27,16 @@ sudo -i
 cd /etc/dhcp/
 cp dhcpd.conf dhcpd.conf.bak
 vi dhcpd.conf
-
+```
 # Global settings
 default-lease-time 3600;
 max-lease-time 14400;
 
+# Starting DHCP services
 sudo systemctl start dhcpd
-sudo systemctl status dhcpd     # Check for errors
-cat /etc/dhcp/dhcpd.conf        # Verify syntax
-sudo systemctl enable dhcpd
-sudo systemctl is-enabled dhcpd
+sudo systemctl status dhcpd    
 
+# Firewall
 firewall-cmd --list-all
 firewall-cmd --add-service=dhcp --permanent
 firewall-cmd --reload
