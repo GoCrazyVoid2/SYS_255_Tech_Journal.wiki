@@ -9,6 +9,12 @@ sudo useradd alice
 sudo useradd bob
 sudo useradd charlie
 
+# Make Password
+
+sudo passwd alice
+sudo passwd bob
+sudo passwd charlie
+
 # Create groups
 sudo groupadd Marketing
 sudo groupadd Management
