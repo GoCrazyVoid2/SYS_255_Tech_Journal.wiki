@@ -18,7 +18,7 @@ sudo usermod -aG Marketing bob
 sudo usermod -aG Marketing charlie
 sudo usermod -aG Management alice
 
-# Give owner read/write
+# Give owner read/write but others can only read
 chmod 640 newproducts.txt
 
 # Make a directory accessible only to its group
