@@ -19,8 +19,6 @@ sudo usermod -aG Marketing charlie
 sudo usermod -aG Management alice
 Permissions are represented as:
 
-r → read
-
-w → write (modify)
-
-x → execute (or access for directories)
+r = read
+w = write
+x = execute
