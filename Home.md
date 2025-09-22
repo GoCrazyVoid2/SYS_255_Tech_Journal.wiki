@@ -15,3 +15,4 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 ## Week 4: DHCP
 - [[Lab 04]]
 - [[Linux Permissions]]
+- [[Securing SSH]]
