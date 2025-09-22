@@ -16,7 +16,7 @@ sudo groupadd Management
 # Add users to groups
 sudo usermod -aG Marketing bob
 sudo usermod -aG Marketing charlie
-sudo usermod -aG Management alice```
+sudo usermod -aG Management alice'''
 
 
 Permissions are represented as:
