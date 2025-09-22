@@ -34,12 +34,14 @@ default-lease-time 3600;
 max-lease-time 14400;
 ```
 # Starting DHCP services
+```
 sudo systemctl start dhcpd
 sudo systemctl status dhcpd    
-
+```
 # Firewall
+```
 firewall-cmd --list-all
 firewall-cmd --add-service=dhcp --permanent
 firewall-cmd --reload
-firewall-cmd --list-all  # Verify DHCP service is added
-
+firewall-cmd --list-all
+```
