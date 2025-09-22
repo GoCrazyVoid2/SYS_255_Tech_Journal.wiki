@@ -76,5 +76,3 @@ firewall-cmd --list-all
   - **Purpose:** Allows clients to receive optional network parameters without changing their IP assignment.
 
 ---
-
-> These DHCP messages go beyond the basic handshake, helping manage IP address conflicts, releases, and additional configuration dynamically. Wireshark allows you to capture and analyze these specialized packets to understand server-client interactions.
