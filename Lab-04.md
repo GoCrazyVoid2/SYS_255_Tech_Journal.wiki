@@ -29,9 +29,10 @@ cp dhcpd.conf dhcpd.conf.bak
 vi dhcpd.conf
 ```
 # Global settings
+```
 default-lease-time 3600;
 max-lease-time 14400;
-
+```
 # Starting DHCP services
 sudo systemctl start dhcpd
 sudo systemctl status dhcpd    
