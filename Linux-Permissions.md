@@ -1,10 +1,6 @@
 # Tech Journal: Linux File Permissions
 
 ## Creating Users and Groups
-In Linux, we can organize permissions using **users** and **groups**.
-
-- A **user** is an account that owns files and runs processes.  
-- A **group** is a collection of users who share certain permissions.  
 
 ### Example Commands
 ```bash
