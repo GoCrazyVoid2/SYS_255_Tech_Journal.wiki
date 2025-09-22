@@ -2,7 +2,7 @@
 
 ## Creating Users and Groups
 
-### Example Commands
+### Commands and Important Info
 ```bash
 # Create users
 sudo useradd alice
