@@ -11,5 +11,6 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Lab 02]]
 - [[Notes for 2nd Week]]
 ## Week 3: Linux
-
 - [[Lab 03]]
+## Week 4: DHCP
+- [[Lab 04]]
