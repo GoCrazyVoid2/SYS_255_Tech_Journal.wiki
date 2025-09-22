@@ -16,11 +16,20 @@ sudo groupadd Management
 # Add users to groups
 sudo usermod -aG Marketing bob
 sudo usermod -aG Marketing charlie
-sudo usermod -aG Management alice'''
+sudo usermod -aG Management alice
 
+# Give owner read/write
+chmod 640 newproducts.txt
+
+# Make a directory accessible only to its group
+chmod 770 ~/marketing
+
+
+chown alice:marketing newproducts.txt
 
 Permissions are represented as:
 
 r = read
 w = write
 x = execute
+
