@@ -9,7 +9,7 @@
 sudo systemctl restart sshd
 ```
 Now you shouldnt be able to ssh into root
-## describe the difference between /var/log/btmp and journalctl -u sshd.
+##The difference between /var/log/btmp and journalctl -u sshd.
 
 `/var/log/btmp` is a binary log that records **only failed login attempts** from all services and is read with `lastb`. It’s ideal for quickly spotting brute-force attacks or repeated failures.  
 
