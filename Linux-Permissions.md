@@ -38,10 +38,9 @@ Permissions are represented as:
 r = read
 w = write
 x = execute
-'''
 
 to check if things are set correctly do this
-'''
+```
 # Check user group memberships
 id alice
 id bob
