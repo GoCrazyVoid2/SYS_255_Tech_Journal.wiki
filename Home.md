@@ -16,3 +16,5 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Lab 04]]
 - [[Linux Permissions]]
 - [[Securing SSH]]
+## Week 5:ADDS
+- [[Week 5 Notes]]
