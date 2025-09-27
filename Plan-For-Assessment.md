@@ -23,7 +23,7 @@
 │ Services: AD DS, DNS     │  │ Services: DHCP           │  │ Services: User Access    │
 │ Domain: logan.local      │  │                          │  │ Domain: logan.local      │
 └──────────────────────────┘  └──────────────────────────┘  └──────────────────────────┘
-
+Generated using ChatGPT With all the data to make the ascii diagram.
 ```
 ---
 ## ✅ Lab 1: Environment Setup
