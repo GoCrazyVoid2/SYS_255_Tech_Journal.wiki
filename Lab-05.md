@@ -1,11 +1,4 @@
 # Tech Journal – ADDS / Group Policy Lab
-
-## Objectives
-- Create an Organizational Unit (OU) in the domain
-- Add Accounts, Computers, and Groups inside the OU
-- Create and apply Group Policy Objects (GPOs) for Users and Computers
-- Test policies on WKS01 (lab workstation)
-
 ---
 
 ## Steps I Took
