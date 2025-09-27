@@ -31,7 +31,7 @@ gpresult /r
 
 # Show applied policies for computer
 gpresult /scope computer /r
-
+```
 # Things to Remember
 
 * USER settings apply at login.
