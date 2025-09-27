@@ -56,12 +56,6 @@ Generated using ChatGPT With all the data to make the ascii diagram.
 - [ ] Verify AD DS and DNS services are running.
 - [ ] Join the workstation (`WKS01`) to the domain.
 
-**Commands**
-```powershell
-Install-WindowsFeature AD-Domain-Services
-# Join workstation to domain
-Add-Computer –DomainName logan.local –Restart
-```
 # Windows Server Labs - DHCP and Group Policy
 
 ## Lab 3: DHCP / Networking
