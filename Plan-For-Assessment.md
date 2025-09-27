@@ -1,6 +1,5 @@
 # SYS-255 Recovery Plan — Labs 1 to 5
 
-If all lab work is lost, this plan outlines how to rebuild everything back up to **Lab 5 (ADDS)**.
 
 ---
 
@@ -116,3 +115,29 @@ gpresult /r
 gpresult /scope computer /r
 ```
 * Verify DisableLastLogin → sign out and check login screen
+
+---
+                       ┌─────────────────────┐
+                       │    FIREWALL01      │
+                       │  Role: Firewall    │
+                       │  IP: 192.168.1.1   │
+                       └─────────┬──────────┘
+                                 │
+               ┌─────────────────┴───────────────────┐
+               │        Internal Network             │
+               │         (192.168.1.0/24)            │
+               └─────────────────┬───────────────────┘
+                                 │
+         ┌───────────────────────┼───────────────────────┐
+         │                       │                       │
+┌─────────┴──────────┐ ┌────────┴─────────┐ ┌─────────┴──────────┐
+│ AD01 │ │ DHCP01 │ │ WKS01 │
+│ Hostname: AD01 │ │ Hostname: DHCP01 │ │ Hostname: WKS01 │
+│ Domain: lab.local │ │ Role: DHCP │ │ Domain: lab.local │
+│ IP: 192.168.1.10 │ │ IP: 192.168.1.20 │ │ IP: DHCP Assigned │
+│ Roles: AD DS, DNS │ │ Scope: │ │ (192.168.1.100+) │
+│ │ │ 192.168.1.100-200│ │ │
+└─────────────────────┘ └─────────────────┘ └─────────────────────┘
+
+yaml
+Copy code
