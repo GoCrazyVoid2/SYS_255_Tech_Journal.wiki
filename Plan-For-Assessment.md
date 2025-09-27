@@ -1,5 +1,28 @@
 # SYS-255 Recovery Plan — Labs 1 to 5
 
+# 🖧 SYS255 Lab Network (ASCII Diagram)
+
+                               ┌──────────────────────────────┐
+                               │          FIREWALL01          │
+                               │ Hostname: FIREWALL01         │
+                               │ IP: 10.0.5.2                 │
+                               │ Services: Firewall           │
+                               └───────────────┬──────────────┘
+                                               │
+                                               │ "Cable" (Internal Network 10.0.5.0/24)
+                                               │
+      ┌──────────────────────────────┬─────────┼─────────┬──────────────────────────────┐
+      │                              │         │         │                              │
+
+┌───────────────┐           ┌────────────────┐          ┌──────────────────────────────┐
+│      AD01      │           │     DHCP01     │          │             WKS01            │
+│ Hostname: AD01 │           │ Hostname: DHCP01│          │ Hostname: WKS01             │
+│ IP: 10.0.5.5   │           │ IP: 10.0.5.3   │          │ IP: DHCP Assigned           │
+│ Services: AD DS│           │ Services: DHCP │          │ Services: Client             │
+│ DNS            │           └────────────────┘          │ Domain: logan.local         │
+│ Domain:        │                                       └──────────────────────────────┘
+│ logan.local    │
+└───────────────┘
 
 ---
 
@@ -116,28 +139,4 @@ gpresult /scope computer /r
 ```
 * Verify DisableLastLogin → sign out and check login screen
 
----
-                       ┌─────────────────────┐
-                       │    FIREWALL01      │
-                       │  Role: Firewall    │
-                       │  IP: 192.168.1.1   │
-                       └─────────┬──────────┘
-                                 │
-               ┌─────────────────┴───────────────────┐
-               │        Internal Network             │
-               │         (192.168.1.0/24)            │
-               └─────────────────┬───────────────────┘
-                                 │
-         ┌───────────────────────┼───────────────────────┐
-         │                       │                       │
-┌─────────┴──────────┐ ┌────────┴─────────┐ ┌─────────┴──────────┐
-│ AD01 │ │ DHCP01 │ │ WKS01 │
-│ Hostname: AD01 │ │ Hostname: DHCP01 │ │ Hostname: WKS01 │
-│ Domain: lab.local │ │ Role: DHCP │ │ Domain: lab.local │
-│ IP: 192.168.1.10 │ │ IP: 192.168.1.20 │ │ IP: DHCP Assigned │
-│ Roles: AD DS, DNS │ │ Scope: │ │ (192.168.1.100+) │
-│ │ │ 192.168.1.100-200│ │ │
-└─────────────────────┘ └─────────────────┘ └─────────────────────┘
 
-yaml
-Copy code
