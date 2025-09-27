@@ -24,7 +24,7 @@
    - Removed Recycling Bin
 7. Made a Computer GPO: `DisableLastLogin`
    - Applied to **Domain Computers**
-   - Enabled “Do not display last user name”
+   - Enabled the policy that stops you from seeing who last logged in
 
 ---
 
