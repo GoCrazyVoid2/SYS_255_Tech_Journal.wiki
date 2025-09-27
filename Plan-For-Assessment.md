@@ -139,5 +139,5 @@ gpresult /r
 gpresult /scope computer /r
 ```
 * Verify DisableLastLogin → sign out and check login screen
-
+---
 
