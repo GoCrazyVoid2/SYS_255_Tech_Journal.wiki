@@ -18,3 +18,4 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Securing SSH]]
 ## Week 5:ADDS
 - [[Week 5 Notes]]
+- [[Lab 05]]
