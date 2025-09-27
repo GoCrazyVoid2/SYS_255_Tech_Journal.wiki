@@ -50,9 +50,8 @@ Generated using ChatGPT With all the data to make the ascii diagram.
 **Goal:** Promote the server to a domain controller.
 
 ### To Do
-- [ ] Install **Active Directory Domain Services** role.
 - [ ] Promote the server to a new domain:  
-  - Example: `lab.local`
+  - Example: `logan.local`
 - [ ] Reboot the DC after promotion.
 - [ ] Verify AD DS and DNS services are running.
 - [ ] Join the workstation (`WKS01`) to the domain.
@@ -61,7 +60,7 @@ Generated using ChatGPT With all the data to make the ascii diagram.
 ```powershell
 Install-WindowsFeature AD-Domain-Services
 # Join workstation to domain
-Add-Computer –DomainName lab.local –Restart
+Add-Computer –DomainName logan.local –Restart
 ```
 # Windows Server Labs - DHCP and Group Policy
 
