@@ -39,7 +39,7 @@ If all lab work is lost, this plan outlines how to rebuild everything back up to
 Install-WindowsFeature AD-Domain-Services
 # Join workstation to domain
 Add-Computer –DomainName lab.local –Restart
-
+```
 Windows Server Labs - DHCP and Group Policy
 ✅ Lab 3: DHCP / Networking
 Goal: Provide automatic IPs to clients.
