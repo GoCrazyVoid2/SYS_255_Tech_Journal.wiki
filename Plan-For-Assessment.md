@@ -40,81 +40,79 @@ Install-WindowsFeature AD-Domain-Services
 # Join workstation to domain
 Add-Computer –DomainName lab.local –Restart
 ```
-Windows Server Labs - DHCP and Group Policy
-✅ Lab 3: DHCP / Networking
-Goal: Provide automatic IPs to clients.
-To Do
+# Windows Server Labs - DHCP and Group Policy
 
- Install DHCP Server role on the DC
- Configure a scope (e.g. 192.168.1.100–192.168.1.200)
- Authorize the DHCP server in AD
- Release/renew IP on WKS01 → confirm DHCP works
+## Lab 3: DHCP / Networking
 
-Commands
-cmdipconfig /release
+**Goal:** Provide automatic IPs to clients.
+
+### To Do
+* Install **DHCP Server** role on the DC
+* Configure a scope (e.g. `192.168.1.100`–`192.168.1.200`)
+* Authorize the DHCP server in AD
+* Release/renew IP on WKS01 → confirm DHCP works
+
+### Commands
+```
+ipconfig /release
 ipconfig /renew
 ipconfig /all
-Things to Remember
+```
 
-Without authorization, DHCP won't serve addresses
-Confirm the lease time setting
+### Things to Remember
+* Without authorization, DHCP won't serve addresses
+* Confirm the lease time setting
 
+---
 
-✅ Lab 4: More Services & Prep
-Goal: Expand directory objects and prepare structure for Group Policy.
-To Do
+## Lab 4: More Services & Prep
 
- Open Active Directory Users and Computers
- Create OU structure:
+**Goal:** Expand directory objects and prepare structure for Group Policy.
 
-  SYS255
-  ├── Accounts
-  ├── Computers
-  └── Groups
+### To Do
+* Open **Active Directory Users and Computers**
+* Create OU structure:
+  * SYS255
+    * Accounts
+    * Computers
+    * Groups
+* Create users: `Alice`, `Bob`, `Charlie`
+* Move `WKS01` into `SYS255\Computers`
+* Create security group `custom-desktop`:
+  * Members: Alice + Bob (not Charlie)
 
- Create users: Alice, Bob, Charlie
- Move WKS01 into SYS255\Computers
- Create security group custom-desktop:
+### Things to Remember
+* Use OUs to separate your lab objects from defaults
+* Best practice: use clear naming for groups (e.g. `Dept_RW_ACL`)
 
-Members: Alice + Bob (not Charlie)
+---
 
+## Lab 5: ADDS / Group Policy
 
+**Goal:** Apply user & computer policies with GPOs.
 
-Things to Remember
+### To Do
 
-Use OUs to separate your lab objects from defaults
-Best practice: use clear naming for groups (e.g. Dept_RW_ACL)
+#### 1. User Policy
+* Create GPO `sys255-desktop`
+* Link to SYS255 OU
+* Edit GPO → Enable **Remove Recycle Bin Icon**
+* Security filter:
+  * Add `custom-desktop`
+  * Remove `Authenticated Users`
 
+#### 2. Computer Policy
+* Create GPO `DisableLastLogin`
+* Link to `SYS255\Computers` OU
+* Edit GPO → Enable **Do not display last user name**
+* Filter → Apply only to **Domain Computers**
 
-✅ Lab 5: ADDS / Group Policy
-Goal: Apply user & computer policies with GPOs.
-To Do
-1. User Policy
-
- Create GPO sys255-desktop
- Link to SYS255 OU
- Edit GPO → Enable Remove Recycle Bin Icon
- Security filter:
-
-Add custom-desktop
-Remove Authenticated Users
-
-
-
-2. Computer Policy
-
- Create GPO DisableLastLogin
- Link to SYS255\Computers OU
- Edit GPO → Enable Do not display last user name
- Filter → Apply only to Domain Computers
-
-3. Test Policies
-
- Login to WKS01 as Alice → confirm no Recycle Bin
- Run the following commands:
-
-cmd  gpupdate /force
-  gpresult /r
-  gpresult /scope computer /r
-
- Verify DisableLastLogin → sign out and check login screen
+#### 3. Test Policies
+* Login to `WKS01` as Alice → confirm no Recycle Bin
+* Run the following commands:
+```
+gpupdate /force
+gpresult /r
+gpresult /scope computer /r
+```
+* Verify DisableLastLogin → sign out and check login screen
