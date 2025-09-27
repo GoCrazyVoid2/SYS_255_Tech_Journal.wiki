@@ -15,14 +15,13 @@
    - Computers
    - Groups
 3. Created users: **Alice**, **Bob**, and **Charlie**  
-   - (Skipped “force password change at login” for the lab)
 4. Moved `WKS01` into `SYS255\Computers`
 5. Created group: `custom-desktop`  
-   - Added Alice + Bob (Charlie was left out)
+   - Added Alice + Bob
 6. Made a User GPO: `sys255-desktop`
    - Applied only to `custom-desktop` group
    - Removed **Authenticated Users** from filter
-   - Edited policy: **Remove Recycle Bin Icon**
+   - Removed Recycling Bin
 7. Made a Computer GPO: `DisableLastLogin`
    - Applied to **Domain Computers**
    - Enabled “Do not display last user name”
