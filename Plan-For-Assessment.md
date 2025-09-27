@@ -1,31 +1,30 @@
 # SYS-255 Recovery Plan — Labs 1 to 5
 
+``` 
 # 🖧 SYS255 Lab Network (ASCII Diagram)
 
-                               ┌──────────────────────────────┐
-                               │          FIREWALL01          │
-                               │ Hostname: FIREWALL01         │
-                               │ IP: 10.0.5.2                 │
-                               │ Services: Firewall           │
-                               └───────────────┬──────────────┘
-                                               │
-                                               │ "Cable" (Internal Network 10.0.5.0/24)
-                                               │
-      ┌──────────────────────────────┬─────────┼─────────┬──────────────────────────────┐
-      │                              │         │         │                              │
+                     ┌──────────────────────────┐
+                     │        FIREWALL01        │
+                     │ Hostname: FIREWALL01     │
+                     │ IP: 10.0.5.2             │
+                     │ Services: Firewall       │
+                     └─────────────┬────────────┘
+                                   │
+                                   │ Internal Network (10.0.5.0/24)
+                                   │
+        ┌───────────────┬──────────┼──────────┬───────────────┐
+        │               │          │          │               │
 
-┌───────────────┐           ┌────────────────┐          ┌──────────────────────────────┐
-│      AD01      │           │     DHCP01     │          │             WKS01            │
-│ Hostname: AD01 │           │ Hostname: DHCP01│          │ Hostname: WKS01             │
-│ IP: 10.0.5.5   │           │ IP: 10.0.5.3   │          │ IP: DHCP Assigned           │
-│ Services: AD DS│           │ Services: DHCP │          │ Services: Client             │
-│ DNS            │           └────────────────┘          │ Domain: logan.local         │
-│ Domain:        │                                       └──────────────────────────────┘
-│ logan.local    │
-└───────────────┘
-
+┌──────────────────┐  ┌──────────────────┐  ┌──────────────────┐
+│       AD01        │  │      DHCP01      │  │      WKS01       │
+│ Hostname: AD01    │  │ Hostname: DHCP01 │  │ Hostname: WKS01  │
+│ IP: 10.0.5.5      │  │ IP: 10.0.5.3     │  │ IP: DHCP Assigned│
+│ Services: AD DS,  │  │ Services: DHCP   │  │ Services: Client │
+│ DNS               │  │                  │  │ Domain: logan.local │
+│ Domain: logan.local │ └──────────────────┘ └──────────────────┘
+└──────────────────┘
+```
 ---
-
 ## ✅ Lab 1: Environment Setup
 **Goal:** Build the foundation (VMs, networking, server install).
 
