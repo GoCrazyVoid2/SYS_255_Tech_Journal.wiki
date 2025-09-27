@@ -31,3 +31,13 @@ gpresult /r
 
 # Show applied policies for computer
 gpresult /scope computer /r
+
+# Things to Remember
+
+* USER settings apply at login.
+
+* COMPUTER settings apply at boot.
+
+* GPO filters: remove Authenticated Users if you want to target only specific groups.
+
+* Always Run as Administrator for gpupdate/gpresult on the workstation.
