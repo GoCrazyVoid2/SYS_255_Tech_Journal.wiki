@@ -19,3 +19,5 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 ## Week 5:ADDS
 - [[Lab 05]]
 - [[Plan For Assessment]]
+## 
+- [[Assessment Work]]
