@@ -21,3 +21,5 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Plan For Assessment]]
 ## 
 - [[Assessment Work]]
+## Week 7: FS
+- [[Lab 06]]
