@@ -24,11 +24,6 @@
 - Confirmed **S:** drive appeared in File Explorer
 
 ---
-
-## Reflection
-This lab helped me learn how to manage a Server Core machine, use RSAT for remote admin, and apply Group Policy to automate drive mapping.  
-It showed how domain management, permissions, and GPOs all connect in a Windows environment.
----
 ## Additional info
 
 * Remote administration is one of the most important parts of managing Windows servers in an enterprise environment. Tools like RSAT (Remote Server Administration Tools) allow system admins to manage multiple servers from one console instead of logging into each server directly. This improves security because admins don’t need to enable the full GUI or RDP on every machine.
