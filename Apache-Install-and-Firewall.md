@@ -1,7 +1,4 @@
-# Apache Installation and Firewall Configuration - Tech Log
-
-## Overview
-This log documents the process of installing and configuring Apache (`httpd`) on **web01-yourname**, including firewall setup for HTTP and HTTPS traffic.
+# Apache Installation and Firewall Configuration
 
 ## Steps Taken
 
