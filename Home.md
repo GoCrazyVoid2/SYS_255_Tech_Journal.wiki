@@ -23,5 +23,7 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[Assessment Work]]
 ## Week 7: FS
 - [[Lab 06]]
-## Week 8: DHCP Server Setup
+## Week 8: DHCP Server Setup/Apache
 - [[DHCP Down]]
+- [[Linux Domain Join]]
+- [[Apache Install and Firewall]]
