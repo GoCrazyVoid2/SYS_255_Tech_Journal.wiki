@@ -27,3 +27,6 @@ This is Logan Lammey's Wiki for Joe Eastman's SYS-255 Class
 - [[DHCP Down]]
 - [[Linux Domain Join]]
 - [[Apache Install and Firewall]]
+## Week 9: Bash Scripting
+
+## Week 10: Powershell
